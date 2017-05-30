@@ -52,3 +52,4 @@ DB_PASSWORD=admin
 ```plsql
 CREATE EXTENSION postgis;
 ```
+NOTA: si al ejecutar la query salta el siguiente error: 'could not open extension control file "/usr/share/postgresql/9.3/extension/postgis.control" ', instalar los siguientes paquetes: 'postgis postgresql-9.3-postgis-2.1'.
