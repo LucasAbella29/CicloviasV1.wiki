@@ -11,6 +11,7 @@ Para determinar el peso de cada trayecto, se tendrán en cuenta:
 A partir de estos datos se determinan otros 2 factores que influyen en el peso del trayecto (Pt), como lo son:
 
 **_1 - El factor de frecuencia del trayecto (Ff)_**
+
 Que se calcula teniendo en cuenta:
 * La frecuencia actual (fa): la cantidad de veces que se realizó el trayecto
 * La frecuencia mínima (fmin): la frecuencia mínima del conjunto de recorridos analizado
@@ -22,6 +23,7 @@ Que se calcula teniendo en cuenta:
 Donde (fa - fmin) > 0 , dado que los trayectos analizados son realizados por lo menos una vez.
 
 **_2 - El factor de usuarios distintos del trayecto (Fu)_**
+
 Que se obtiene a partir de:
 * La cantidad de usuarios distintos del trayecto (#u): número de usuarios distintos que realizan el trayecto
 * La cantidad de usuarios distintos totales (Ut): cantidad de usuarios distintos del conjunto de recorridos analizado
@@ -30,12 +32,13 @@ Que se obtiene a partir de:
 
 Donde #u > 0 , dado que un trayecto pertenece como mínimo a un usuario.
 
-_**3 -**_ Sin embargo contar con estos 2 factores no es suficiente, puesto que no influyen de igual modo a la hora de ponderar el trayecto, no tienen la misma importancia. Para esto también se establece una importancia para ambos factores (If y Iu). Donde:
-If + Iu = 100
+_**3 -**_ Sin embargo contar con estos 2 factores no es suficiente, puesto que no influyen de igual modo a la hora de ponderar el trayecto, no tienen la misma importancia. Para esto también se establece una importancia para ambos factores (If y Iu).
+
+Donde: If + Iu = 100
 
 Con los datos ya establecidos podemos pasar a la descripción de la fórmula final de ponderación:
 
-**Pt = If*Ff + Iu*Fu**
+**Pt = (If x Ff) + (Iu x Fu)**
 
 Con 10 =< Pt <= 100.
 
