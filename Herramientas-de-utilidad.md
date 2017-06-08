@@ -1,4 +1,4 @@
-## Administrador de base de datos web (postgreSQL)
+## Administrador de base de datos web (postgreSQL) -- **pgadmin**
 
 https://help.ubuntu.com/community/phpPgAdmin
 
