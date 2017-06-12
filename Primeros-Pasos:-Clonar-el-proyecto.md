@@ -33,7 +33,7 @@ php artisan key:generate
 php artisan config:clear
 ```
 
-Instalación de librerías webs.
+## Instalación de librerías webs.
 
 Se utiliza Bower para la instalación de librerías web necesarias para el proyecto. El archivo bower.json define las versiones y para instalar las librerías hay que ejecutar el comando donde se encuentra el archivo bower.json 
 
