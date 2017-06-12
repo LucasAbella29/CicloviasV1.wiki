@@ -56,15 +56,15 @@ NOTA: si al ejecutar la query salta el siguiente error: 'could not open extensio
 
 NOTA2: Si laravel devuelve al revez las coordenadas en algún geometry
 
-ALTER TABLE trips 
-  ALTER COLUMN geom TYPE geography(LineString,4326) 
+```plsql
+ALTER TABLE trips
+  ALTER COLUMN geom TYPE geography(LineString,4326)
   USING ST_FlipCoordinates(
     geom::geometry)::geography(LineString,4326);
-
+```
 
 # Crear un modelo y una migracion utilizando el geo-punto.
 1. Primero se necesita cambiar el Blueprint incluido por defecto, por el que incluye la extension.
 ```php
 use Phaza\LaravelPostgis\Schema\Blueprint;
 ```
-
