@@ -33,10 +33,31 @@ php artisan key:generate
 php artisan config:clear
 ```
 
-## Instalación de librerías webs.
+## Instalación de librerías web's.
 
-Se utiliza Bower para la instalación de librerías web necesarias para el proyecto. El archivo bower.json define las versiones y para instalar las librerías hay que ejecutar el comando donde se encuentra el archivo bower.json 
+1. Se debe incialmente instalar el paquete **npm** de [**Node.JS**](http://nodejs.org/) desde la consola:
 
 ```shell
-cd public/js/assets/libs/ bower install
+sudo apt-get update
+```
+```shell
+sudo apt-get install nodejs
+```
+```shell
+sudo apt-get install npm
+```
+
+2. Se debe realizar la instalacion de [**Bower**](https://bower.io/) para poder realizar la instalacion de las librerias web necesarias dentro del proyecto:
+
+```shell
+npm install -g bower
+```
+
+3. Se realiza dentro de la carpeta de librerias, la instalacion de las librerias web necesarias:
+
+```shell
+cd public/js/assets/libs/
+```
+```shell
+bower install
 ```
