@@ -18,7 +18,7 @@ Los datos que representan, son el nombre, descripción, usuario, tiempo del reco
 Los datos que representan, son el nombre, descripción, usuario, ponderación, la linea del trayecto realizado (Linestring).
 
 * Names: representación de ciclistas ficticios que realizan Recorrido generados en la ciudad.
-Los datos que representan, son el nombre.
+Representa el nombre.
 
 
 
