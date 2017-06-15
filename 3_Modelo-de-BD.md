@@ -6,4 +6,5 @@ El diagrama de la Base de Datos muestra las siguientes Entidades:
 Los datos que representan, son el nombre, dirección, ubicación geográfica.
 
 * Zones (Zonas): muestra los datos referidos a las Zonas que esta delimitada la ciudad de Puerto Madryn. 
-Los datos que representan, son el nombre, dirección, ubicación geográfica.
+Los datos que representan, son el nombre, dirección, puntos que delimitan la extensión de una zona.
+
