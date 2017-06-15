@@ -14,8 +14,8 @@ Los datos que representan, son el nombre y los puntos de todas las esquinas refe
 * Trips (Recorridos): muestra los datos referidos a los Recorridos realizados por los ciclistas en la ciudad de Puerto Madryn. 
 Los datos que representan, son el nombre, descripción, usuario, tiempo del recorrido, distancia, el recorrido que realiza (Linestring), y una referencia al datalog.
 
-* Journeys(Trayectos): representación de los trayectos en linea recta que unidos forman un Recorrido.
-Los datos que representan, son el nombre, descripción, usuario, ponderación, el recorrido que realiza (Linestring).
+* Journeys (Trayectos): representación de los trayectos en linea recta que unidos forman un Recorrido.
+Los datos que representan, son el nombre, descripción, usuario, ponderación, la linea del trayecto realizado (Linestring).
 
 
 
