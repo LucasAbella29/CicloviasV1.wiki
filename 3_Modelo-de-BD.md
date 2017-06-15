@@ -9,4 +9,4 @@ Los datos que representan, son el nombre, dirección, ubicación geográfica.
 Los datos que representan, son el nombre, dirección, puntos que delimitan la extensión de una zona.
 
 * Roads (Calles): muestra los datos referidos a las calles de la ciudad de Puerto Madryn. 
-Los datos que representan, son el nombre, dirección, puntos que delimitan la extensión de una zona.
+Los datos que representan, son el nombre y los puntos de todas las esquinas referidas a esa calle.
