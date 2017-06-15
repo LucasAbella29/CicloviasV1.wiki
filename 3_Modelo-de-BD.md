@@ -12,4 +12,4 @@ Los datos que representan, son el nombre, dirección, puntos que delimitan la ex
 Los datos que representan, son el nombre y los puntos de todas las esquinas referidas a esa calle.
 
 * Trips (Recorridos): muestra los datos referidos a los Recorridos realizados por los ciclistas en la ciudad de Puerto Madryn. 
-Los datos que representan, son el 
+Los datos que representan, son el nombre, descripción, usuario, tiempo del recorrido
