@@ -20,5 +20,8 @@ Los datos que representan, son el nombre, descripción, usuario, ponderación, l
 * Names: representación de ciclistas ficticios que realizan Recorrido generados en la ciudad.
 Representa el nombre.
 
-
-
+Nota: Las siguientes tablas no forman parte de la aplicación sino que forman parte del entorno de la misma:
+- Users.
+- Spatial_ref_sys.
+- Migrations.
+- Password_resets.
