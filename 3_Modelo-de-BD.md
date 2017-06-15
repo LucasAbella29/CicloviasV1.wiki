@@ -8,3 +8,5 @@ Los datos que representan, son el nombre, dirección, ubicación geográfica.
 * Zones (Zonas): muestra los datos referidos a las Zonas que esta delimitada la ciudad de Puerto Madryn. 
 Los datos que representan, son el nombre, dirección, puntos que delimitan la extensión de una zona.
 
+* Roads (Calles): muestra los datos referidos a las calles de la ciudad de Puerto Madryn. 
+Los datos que representan, son el nombre, dirección, puntos que delimitan la extensión de una zona.
