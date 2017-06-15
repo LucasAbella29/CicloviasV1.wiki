@@ -1,2 +1,0 @@
-# Incorporacion de scripts
-Al incluir los scripts en el index.html se debe tener en cuenta que puedan existir dependencias entre los modulos. Esto puede culminar en problemas a la hora del despliegue, de la injeccion de depencias de los modulos.
