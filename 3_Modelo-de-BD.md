@@ -10,3 +10,6 @@ Los datos que representan, son el nombre, dirección, puntos que delimitan la ex
 
 * Roads (Calles): muestra los datos referidos a las calles de la ciudad de Puerto Madryn. 
 Los datos que representan, son el nombre y los puntos de todas las esquinas referidas a esa calle.
+
+* Trips (Recorridos): muestra los datos referidos a los Recorridos realizados por los ciclistas en la ciudad de Puerto Madryn. 
+Los datos que representan, son el nombre y los puntos de todas las esquinas referidas a esa calle.
