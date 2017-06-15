@@ -2,4 +2,4 @@
 
 El diagrama de la Base de Datos muestra las siguientes Entidades:
 
-* Centrality(Centralidades) 
+* Centralities (Centralidades): muestra los datos referidos a Centralidades, que son puntos de interés para los ciclistas. En ellos se destacan establecimientos educativos, farmacias, etc. 
