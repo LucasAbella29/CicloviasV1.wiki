@@ -17,5 +17,8 @@ Los datos que representan, son el nombre, descripción, usuario, tiempo del reco
 * Journeys (Trayectos): representación de los trayectos en linea recta que unidos forman un Recorrido.
 Los datos que representan, son el nombre, descripción, usuario, ponderación, la linea del trayecto realizado (Linestring).
 
+* Names: representación de ciclistas ficticios que realizan Recorrido generados en la ciudad.
+Los datos que representan, son el nombre, descripción, usuario, ponderación, la linea del trayecto realizado (Linestring).
+
 
 
