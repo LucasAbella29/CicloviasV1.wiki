@@ -15,7 +15,7 @@ Los datos que representan, son el nombre y los puntos de todas las esquinas refe
 Los datos que representan, son el nombre, descripción, usuario, tiempo del recorrido, distancia, el recorrido que realiza (Linestring), y una referencia al datalog.
 
 * Journeys(Trayectos): representación de los trayectos en linea recta que unidos forman un Recorrido.
-Los datos que representan, son el nombre, descripción, usuario, tiempo del recorrido, distancia, el recorrido que realiza (Linestring), y una referencia al datalog.
+Los datos que representan, son el nombre, descripción, usuario, ponderación, el recorrido que realiza (Linestring).
 
 
 
