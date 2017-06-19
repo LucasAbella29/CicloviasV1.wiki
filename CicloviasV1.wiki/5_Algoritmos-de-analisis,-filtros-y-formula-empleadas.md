@@ -45,3 +45,12 @@ Con 10 =< Pt <= 100.
 Donde If = 70 e Iu = 30, puesto que consideramos que Ff es más determinante que Fu.
 
 ## Función en el Backend
+
+La funcion se encuentra en el archivo "RankingTrips.php" ubicada en "app/Service", y se denomina _getTramosRanking(idTrips)_, donde idTrips es un array con los id del cunjunto de recorridos.
+Esta funcion da como resultado una lista con los tramos interseccion del cunjunto.
+Cada tramo cuenta con:
+* id: identificador del tramo
+* geom: geom del tramo
+* ranking: representa la ponderacioon del tramo obtenida
+* frequency: frecuencia del tramo, cantidad de veces que se realizo el recorrido
+* density: densidad del tramo, cantidad de usuarios distintos que pasan por el tramo
