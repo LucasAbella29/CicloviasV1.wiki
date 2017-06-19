@@ -43,3 +43,5 @@ Con los datos ya establecidos podemos pasar a la descripción de la fórmula fin
 Con 10 =< Pt <= 100.
 
 Donde If = 70 e Iu = 30, puesto que consideramos que Ff es más determinante que Fu.
+
+## Función en el Backend
