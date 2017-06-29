@@ -1,5 +1,5 @@
-# Instalacion de librerias
-Para el dashboard se utilizo las siguientes librerias para la generación de gráficos estadísticos 
+# Instalacion de librerías
+Para el dashboard se utilizo las siguientes librerías para la generación de gráficos estadísticos 
 ## Chart.js#2.6.0
 bower install chart.js --save
 
@@ -9,4 +9,4 @@ bower install angular-chart.js --save
 
 link:https://github.com/jtblin/angular-chart.js
 
-Observación: se aclara que en el push realizado sobre la implementación de esta funcionalidad ya están declaradas estas librerias como dependencias en el bower.json del proyecto, o sea, que seria suficiente con ejecutar **bower update**.
+Observación: se aclara que en el push realizado sobre la implementación de esta funcionalidad ya están declaradas estas librerías como dependencias en el bower.json del proyecto, o sea, que seria suficiente con ejecutar **bower install** nuevamente para que se agreguen las solo las faltantes.
