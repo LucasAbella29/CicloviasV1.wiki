@@ -123,19 +123,23 @@ $ sudo chgrp -R www-data storage bootstrap/cache
 $ sudo chmod -R ug+rwx storage bootstrap/cache
 ```
 
-4. Se debe crear el archivo .env que es ignorado por el git. Para eso hay que duplicar el archivo que se llama ".env~" y renombrarlo como ".env".
+4. Se cambian los permisos de la carpeta "public".
+```shell
+$ sudo chmod -R +r public
+```
+
+5. Se debe crear el archivo .env que es ignorado por el git. Para eso hay que duplicar el archivo que se llama ".env~" y renombrarlo como ".env".
 ```shell
 $ cp .env~ .env
 ```
 
-5. Luego se ejecutan los comandos:
+6. Luego se ejecutan los comandos:
 ```shell
 $ php artisan key:generate
 $ php artisan config:clear
 ```
 
-6. Se realiza dentro de la carpeta de librerías, la instalacion de las librerías web necesarias:
-
+7. Se realiza dentro de la carpeta de librerías, la instalacion de las librerías web necesarias:
 ```shell
 $ cd public/js/assets/libs/
 $ bower install
