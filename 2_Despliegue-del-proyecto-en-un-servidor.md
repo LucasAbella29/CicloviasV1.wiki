@@ -76,7 +76,7 @@ ALTER USER admin WITH SUPERUSER; --Se establecen permisos de superusuario para a
 
 9. Se realiza la instalacion del composer.
 ```shell
-$ sudo apt-get install curl php5-cli git
+$ sudo apt-get install curl php7.0-cli git
 $ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 $ sudo chown -R $USER $HOME/.composer
 ```
@@ -131,8 +131,6 @@ $ cp .env~ .env
 5. Luego se ejecutan los comandos:
 ```shell
 $ php artisan key:generate
-```
-```shell
 $ php artisan config:clear
 ```
 
@@ -140,7 +138,5 @@ $ php artisan config:clear
 
 ```shell
 $ cd public/js/assets/libs/
-```
-```shell
 $ bower install
 ```
